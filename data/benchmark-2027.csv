@@ -1,0 +1,6 @@
+sector,n,spf_present,spf_hardfail,dmarc_present,dmarc_reject,dmarc_quarantine,dmarc_none,dmarc_rua,mta_sts,bimi,dnssec,caa
+South Florida Healthcare & Hospital Systems,15,15,6,15,5,6,4,12,0,0,1,0
+South Florida Law Firms,15,15,5,15,6,7,2,13,0,0,1,0
+South Florida Financial Wealth & Regional Banking,15,15,8,15,8,2,5,14,2,1,0,0
+South Florida Municipal & Higher Education,15,15,4,15,6,6,3,14,1,1,2,2
+All Benchmarked South Florida Institutions,60,60,23,60,25,21,14,53,3,3,4,2
